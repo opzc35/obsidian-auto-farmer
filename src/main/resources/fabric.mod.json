@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "obsidianautofarmer",
+  "version": "${version}",
+  "name": "Obsidian Auto Farmer",
+  "description": "Automatically collects lava from cauldrons, travels to target, places lava, and mines obsidian in a loop.",
+  "authors": ["Codex"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.obsidianautofarmer.ObsidianAutoFarmerClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "~1.20.1"
+  }
+}
